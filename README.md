@@ -1,59 +1,43 @@
-# Audio to Text API
+# Audio to Text API 🎤
 
-A FastAPI-based REST API that converts audio files to text using speech recognition.
+A single-file FastAPI application that converts audio files to text using speech recognition. Upload audio files or record from your microphone and get instant transcription!
 
 ## Features
 
 - 🎤 Upload audio files and get transcribed text
+- 🎙️ Record directly from microphone (browser-based)
 - 🌍 Support for multiple audio formats (WAV, MP3, FLAC, OGG, M4A, WEBM)
 - 🗣️ Multi-language support
+- 🎨 Beautiful web interface included
 - 🚀 Fast and easy-to-use REST API
 - 📝 Automatic audio processing and noise reduction
 
-## Prerequisites
+## Quick Start (3 Steps Only!)
 
-- Python 3.8 or higher
-- pip (Python package manager)
-- Internet connection (for Google Speech Recognition API)
+### 1. Install Dependencies
 
-## Installation
-
-1. **Clone or navigate to the project directory:**
-```bash
-cd /workspace
-```
-
-2. **Install system dependencies (Linux/Ubuntu):**
-```bash
-sudo apt-get update
-sudo apt-get install -y portaudio19-dev python3-pyaudio ffmpeg
-```
-
-For macOS:
-```bash
-brew install portaudio ffmpeg
-```
-
-3. **Install Python dependencies:**
 ```bash
 pip install -r requirements.txt
 ```
 
-## Running the API
-
-Start the server with:
+### 2. Run the Application
 
 ```bash
 python app.py
 ```
 
-Or using uvicorn directly:
+### 3. Open Your Browser
 
-```bash
-uvicorn app:app --reload --host 0.0.0.0 --port 8000
-```
+Go to **http://localhost:8000** and start using it immediately!
 
-The API will be available at `http://localhost:8000`
+That's it! The entire project runs from a single Python file (`app.py`).
+
+## What You Get
+
+When you open http://localhost:8000 in your browser, you'll see:
+- 📁 **Upload Audio File** - Upload any audio file (WAV, MP3, etc.)
+- 🎙️ **Record from Microphone** - Record directly from your browser
+- ✅ **Instant Results** - Get transcribed text immediately
 
 ## API Documentation
 
